@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 66d11827eff10294399d90b19be602d8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - musicSource: {instanceID: 0}
+  - sfxSource: {instanceID: 0}
+  - backgroundMusic: {fileID: 8300000, guid: cfd55db18581ccf4e94809cccaa5d9ea, type: 3}
+  - hoverSound: {fileID: 8300000, guid: 398eac3fd4f0d87408ec7030232af81c, type: 3}
+  - clickSound: {fileID: 8300000, guid: 398eac3fd4f0d87408ec7030232af81c, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
