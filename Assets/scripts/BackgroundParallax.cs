@@ -7,11 +7,13 @@ public class BackgroundParallax : MonoBehaviour
 
     void Start()
     {
+        //save initial position
         startPos = transform.localPosition;
     }
 
     void Update()
     {
+        // Get current mouse position in pixels
         Vector2 mousePos = Input.mousePosition;
         float x = (mousePos.x / Screen.width - 0.5f) * 2f;
         float y = (mousePos.y / Screen.height - 0.5f) * 2f;
