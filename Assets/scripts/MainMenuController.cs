@@ -3,7 +3,6 @@ using UnityEngine.SceneManagement;
 
 public class MainMenuController : MonoBehaviour
 {
-    // 🔹 Add this line to link the UI settings panel
     public GameObject settingsPanel;
 
     public void PlayGame()
